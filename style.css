@@ -1,0 +1,170 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  max-width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "League Spartan";
+}
+.left-image {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: -1;
+}
+.right-image {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: -1;
+}
+main {
+  width: 1110px;
+  min-height: 100px;
+}
+.top {
+  width: 100%;
+  min-height: 50px;
+  margin-bottom: 71px;
+  display: flex;
+}
+.top-left {
+  width: 50%;
+  min-height: 100px;
+}
+.top-right {
+  width: 50%;
+  min-height: 100px;
+}
+.rate {
+  padding: 20px 32px;
+  background-color: #f7f2f7;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+.top-left > h2 {
+  font-size: 56px;
+  font-weight: 700;
+  letter-spacing: -2px;
+  color: #512051;
+  line-height: 48px;
+  margin-bottom: 16px;
+  max-width: 445px;
+}
+.top-left > p {
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 25px;
+  color: #927b91;
+  max-width: 445px;
+}
+#second-rate {
+  position: relative;
+  left: 48.36px;
+}
+#third-rate {
+  position: relative;
+  left: 95.7px;
+}
+.bot {
+  width: 100%;
+  min-height: 50px;
+
+  display: flex;
+  gap: 30px;
+}
+.card {
+  max-width: 350px;
+  min-height: 234px;
+  background-color: #512051;
+  border-radius: 8px;
+  padding: 40px 32px 35px 32px;
+}
+.profile {
+  display: flex;
+  gap: 23px;
+  align-items: center;
+  margin-bottom: 32px;
+}
+.profile > div {
+}
+.profile > div > h4 {
+  color: #fff;
+  margin-bottom: 4px;
+}
+.profile > div > p {
+  color: #ee69a4;
+}
+
+.card > p {
+  color: #fff;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 22px;
+}
+#card-2 {
+  position: relative;
+  top: 16px;
+}
+#card-3 {
+  position: relative;
+  top: 32px;
+}
+
+@media (max-width: 992px) {
+  body {
+    padding: 82px 24px 99px 24px;
+  }
+  .left-image {
+    display: none;
+  }
+  .right-image {
+    display: none;
+  }
+  .top {
+    flex-direction: column;
+  }
+
+  .bot {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .top-left {
+    width: 100%;
+  }
+
+  .top-left > h2 {
+    text-align: center;
+  }
+  .top-left > p {
+    text-align: center;
+  }
+
+  .top-right {
+    width: 100%;
+    margin-top: 39px;
+  }
+
+  #second-rate {
+    position: unset;
+  }
+
+  #third-rate {
+    position: unset;
+  }
+  .rate {
+    flex-direction: column;
+    gap: 15.23px;
+  }
+}
